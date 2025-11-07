@@ -23,11 +23,12 @@ This guide is intended for anyone who creates content or communication for Front
 This style guide is divided into the following key sections:
 
 - **Voice & Tone** – how Frontdesko speaks as a brand  
-- **Writing Rules** – grammar, punctuation, sentence style, and spelling standards  
-- **Formatting & Structure** – headings, lists, capitalization, numbers, dates, UI patterns  
-- **Terminology & Word List** – approved terms, phrases to avoid, hospitality glossary  
-- **UI Content Guidelines** – buttons, error messages, form labels, microcopy patterns  
-- **Content Types** – rules for product text, website content, emails, help docs, and marketing  
-- **Ownership & Updates** – who maintains this guide and how changes are made
+- **Writing Rules** – grammar, punctuation, spelling, and sentence style  
+- **Terminology** – approved terms, phrases to avoid, and hospitality glossary  
+- **UI Text** – patterns for buttons, forms, errors, alerts, and microcopy  
+- **Content Types** – standards for product UI, website, help docs, emails, and marketing  
+- **Visual Style** – logo usage, color palette, typography, and image guidelines  
+- **Ownership** – who maintains this guide and how updates are managed
 
-Use the left sidebar to navigate all style sections.
+
+Use the right sidebar to browse the sections.
