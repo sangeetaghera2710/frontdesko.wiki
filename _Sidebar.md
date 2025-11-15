@@ -9,6 +9,7 @@
   * [Spelling (US English)](Spelling)
   * [Numbers & dates](Numbers-and-dates)
   * [Sentence style](Sentence-style)
+  * [SEO Guidelines](SEO-Guidelines)
 
 * 3. Terminology
   * [Preferred terms](Preferred-terms)
