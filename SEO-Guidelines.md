@@ -107,14 +107,14 @@ Examples:
 ## Image Guidelines
 
 ### Featured Image
-- **Recommended Width:** ~2000 px  
+- **Recommended Size:** 2000 × 1200 px
   (Ghost themes display featured images full-width on large screens, so upload a high-resolution image.)
-- **Minimum Width:** 1200 px  
+- **Minimum Size:** 1200 × 628 px  
 - **Ideal Format:** JPG or WebP  
 - **File Size:** Compress to **under 200–300 KB**
 
 ### Body Images (images inside the blog)
-- **Recommended Width:** ~1200 px  
+- **Recommended Size:** 1200 × 800 px
   (Ghost automatically generates responsive image sizes)
 - **Ideal Format:** JPG or WebP  
 - **File Size:** Compress to **under 200 KB** if possible (for performance and SEO reasons)
