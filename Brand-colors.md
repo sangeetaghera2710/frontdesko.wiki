@@ -15,3 +15,9 @@ Frontdesko’s logo currently uses two core brand colors. These colors define th
 ### Note
 These colors apply **only to the brand logo and identity elements**.  
 A separate **UI color palette** (buttons, alerts, backgrounds, etc.) will be added soon.
+
+## Social Profile Colors
+
+| Color Name | Hex Code | Usage |
+|------------|----------|--------|
+| **Bright Orange** | `#f15a22` | Primary color (social media) |
